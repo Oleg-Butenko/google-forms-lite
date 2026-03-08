@@ -1,0 +1,62 @@
+fragment QuestionFields on Question {
+  id
+  text
+  type
+  required
+  options
+}
+
+fragment FormFields on Form {
+  id
+  title
+  description
+  createdAt
+  questions {
+    ...QuestionFields
+  }
+}
+
+fragment AnswerFields on Answer {
+  questionId
+  value
+  values
+}
+
+fragment ResponseFields on Response {
+  id
+  formId
+  submittedAt
+  answers {
+    ...AnswerFields
+  }
+}
+
+query GetForms {
+  forms {
+    ...FormFields
+  }
+}
+
+query GetForm($id: ID!) {
+  form(id: $id) {
+    ...FormFields
+  }
+}
+
+query GetResponses($formId: ID!) {
+  responses(formId: $formId) {
+    ...ResponseFields
+  }
+}
+
+mutation CreateForm($title: String!, $description: String, $questions: [QuestionInput!]) {
+  createForm(title: $title, description: $description, questions: $questions) {
+    ...FormFields
+  }
+}
+
+mutation SubmitResponse($formId: ID!, $answers: [AnswerInput!]!) {
+  submitResponse(formId: $formId, answers: $answers) {
+    ...ResponseFields
+  }
+}

@@ -1,0 +1,45 @@
+.metaCard {
+	position: relative;
+	overflow: hidden;
+	padding-top: 0;
+}
+
+.accentBar {
+	height: 8px;
+	background: var(--purple);
+	margin: -24px -24px 20px;
+}
+
+.metaFields {
+	display: flex;
+	flex-direction: column;
+	gap: 12px;
+}
+
+.titleInput {
+	font-size: 22px;
+	font-weight: 500;
+}
+.descInput {
+	resize: vertical;
+}
+
+.addCard {
+	text-align: center;
+}
+.addLabel {
+	font-size: 13px;
+	color: var(--grey-600);
+	margin-bottom: 12px;
+}
+.addButtons {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 10px;
+	justify-content: center;
+}
+
+.saveBar {
+	display: flex;
+	justify-content: flex-end;
+}

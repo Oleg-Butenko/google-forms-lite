@@ -1,0 +1,17 @@
+.formHeader { position: relative; overflow: hidden; padding-top: 0; }
+.accentBar { height: 8px; background: var(--purple); margin: -24px -24px 20px; }
+.formTitle { font-size: 22px; font-weight: 400; margin-bottom: 8px; }
+.formDesc { color: var(--grey-600); font-size: 14px; }
+.submitBar { display: flex; justify-content: flex-end; }
+
+.successCard {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  padding: 48px;
+}
+.successCard h2 { font-size: 22px; font-weight: 400; }
+.successCard p { color: var(--grey-600); }
+.successActions { display: flex; gap: 12px; margin-top: 8px; }

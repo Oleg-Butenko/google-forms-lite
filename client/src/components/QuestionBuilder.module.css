@@ -1,0 +1,59 @@
+.questionCard {
+  border-left: 4px solid var(--purple);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.questionHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.questionIndex {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--purple);
+}
+
+.questionControls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.typeSelect {
+  width: auto;
+  padding: 6px 10px;
+  font-size: 13px;
+}
+
+.requiredLabel {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  color: var(--grey-600);
+  cursor: pointer;
+}
+
+.options { display: flex; flex-direction: column; gap: 8px; }
+
+.optionsLabel {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--grey-600);
+}
+
+.optionRow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.optionBullet {
+  font-size: 16px;
+  color: var(--grey-600);
+  flex-shrink: 0;
+}

@@ -1,0 +1,45 @@
+.topBar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.sectionTitle {
+  font-size: 18px;
+  font-weight: 500;
+  color: var(--grey-800);
+}
+
+.formCard {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.formInfo { flex: 1; }
+
+.formTitle {
+  font-size: 16px;
+  font-weight: 500;
+  margin-bottom: 4px;
+}
+
+.formDesc {
+  font-size: 14px;
+  color: var(--grey-600);
+  margin-bottom: 8px;
+}
+
+.formMeta {
+  display: flex;
+  gap: 8px;
+  font-size: 12px;
+  color: var(--grey-600);
+}
+
+.formActions {
+  display: flex;
+  gap: 8px;
+  flex-shrink: 0;
+}
